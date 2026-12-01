@@ -92,6 +92,16 @@ The DSP is unchanged from the hardware-tested 0.22 implementation. Version
 wordmark. Its clean build validation is in
 [BUILD-REPORT-0.23.md](docs/BUILD-REPORT-0.23.md).
 
+### Upcoming icon
+
+![FETCOMP browser icon preview](assets/fetcomp-browser-preview.png)
+![FETCOMP editor icon preview](assets/fetcomp-editor-preview.png)
+
+The renderer in this branch uses Thomas Hammer's MS+ ZIC icon guide for the
+rounded panel and live-knob positions. The refreshed icon has been checked
+offline. The version 0.23 downloads above still contain the original artwork
+while the refresh awaits a pedal display check.
+
 ## Building for your own pedal
 
 FETCOMP is built with the clean-room toolchain from
